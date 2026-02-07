@@ -1,0 +1,16 @@
+# VisualStudio
+.vs/
+*.suo
+*.user
+*.sln.docstates
+
+#Build results
+[Bb]in/
+[Oo]bj/
+
+#EF core local datbase files
+*.db
+*.sqlite
+
+#Logs
+*.log
