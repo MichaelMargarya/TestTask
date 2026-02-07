@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ProductCategoryApi.Api/ProductCategoryApi.Api.csproj" />
+  <Project Path="ProductCategoryApi.Application/ProductCategoryApi.Application.csproj" />
+  <Project Path="ProductCategoryApi.Contracts/ProductCategoryApi.Contracts.csproj" />
+  <Project Path="ProductCategoryApi.Domain/ProductCategoryApi.Domain.csproj" />
+  <Project Path="ProductCategoryApi.Infrastructure/ProductCategoryApi.Infrastructure.csproj" />
+</Solution>

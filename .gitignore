@@ -1,16 +1,17 @@
-# VisualStudio
+# Visual Studio
 .vs/
 *.suo
 *.user
+*.userosscache
 *.sln.docstates
 
-#Build results
+# Build results
 [Bb]in/
 [Oo]bj/
 
-#EF core local datbase files
+# EF Core local database files
 *.db
 *.sqlite
 
-#Logs
+# Logs
 *.log
